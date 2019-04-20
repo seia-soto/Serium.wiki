@@ -9,6 +9,7 @@ The way how to get improved creativity and multi-purpose in Discord. (This appli
 ## Table of Contents
 
 - [index.serium]()
+- [시작하기](first.session)
 
 ### Start session
 
