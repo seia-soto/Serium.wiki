@@ -8,4 +8,4 @@ The way how to get improved creativity and multi-purpose in Discord. (This appli
 
 ## Table of Contents
 
-- [index.serium](.)
+- [index.serium]()
