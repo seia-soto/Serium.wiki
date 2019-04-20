@@ -9,3 +9,13 @@ The way how to get improved creativity and multi-purpose in Discord. (This appli
 ## Table of Contents
 
 - [index.serium]()
+
+### Start session
+
+**이제 개발을 시작해볼까요?**
+
+시작하기 전에, 아래 명령으로 프로젝트 전체를 Git으로 가져올 수 있습니다.
+
+```
+git clone -b nightly https://github.com/Seia-Soto/Serium.git
+```
